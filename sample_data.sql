@@ -17,3 +17,8 @@ INSERT INTO loans (borrower_name, loan_date, returned_at) VALUES
  ('Chong', '2026-12-10', NULL);
 INSERT INTO loan_items (loan_id, equipment_id, quantity) VALUES
  (1, 4, 2), (1, 5, 1), (2, 1, 1), (2, 2, 1), (3, 4, 3);
+
+
+INSERT INTO maintenance (equipment_id, maintenance_date, notes, cost) VALUES
+(1, '2026-12-15', 'Calibrated RJ45 cable tester and replaced 9V battery', 45.00),
+(7, '2026-12-20', 'Cleaned DSLR camera sensor and inspected lens', 120.50);

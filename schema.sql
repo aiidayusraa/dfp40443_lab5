@@ -31,3 +31,12 @@ CREATE TABLE loan_items (
  FOREIGN KEY (loan_id) REFERENCES loans (id) ON DELETE CASCADE,
  FOREIGN KEY (equipment_id) REFERENCES equipment (id) ON DELETE RESTRICT
 ) ENGINE=InnoDB;
+
+CREATE TABLE maintenance (
+    id INT AUTO_INCREMENT PRIMARY KEY,
+    equipment_id INT NOT NULL,
+    maintenance_date DATE NOT NULL,
+    notes TEXT,
+    cost DECIMAL(8,2) NOT NULL DEFAULT 0.00 CHECK (cost >= 0),
+    FOREIGN KEY (equipment_id) REFERENCES equipment (id) ON DELETE RESTRICT
+) ENGINE=InnoDB;
